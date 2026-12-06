@@ -5,27 +5,35 @@
 <title>My Web Page</title>
 </head>
 <body>
+
+<a href="#main-content">Skip to main content</a>
+
 <header>
-  <header>
-<h1>My Favorite Activities</h1>
-<nav>
+<nav aria-label="Primary">
 <ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
+<li><a href="index.html" aria-current="page">Home</a></li>
 <li><a href="contact.html">Contact</a></li>
+<li><a href="about.html">About</a></li>
 </ul>
 </nav>
+
+<h1>My Favorite Activities</h1>
+<p>I enjoy spending time outdoors and learning new skills.</p>
 </header>
 
-<p>I enjoy spending time outdoors and learning new skills.</p>
+<main id="main-content">
 
-<main>
 <a href="about.html">Visit our About page</a>
-  <a href="#hiking">Jump to Hiking</a>
+
+<br><br>
+
+<a href="#hiking">Jump to Hiking</a>
+
 <section>
 <h2>Photography</h2>
 <p><strong>Photography</strong> allows me to capture meaningful moments.</p>
 </section>
+
 <section>
 <h2 id="hiking">Hiking</h2>
 <p>Hiking helps me stay active and explore new places.</p>
@@ -35,9 +43,19 @@
 <li>National parks</li>
 </ul>
 </section>
+
 </main>
+
 <footer>
+<nav aria-label="Footer">
+<ul>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Service</a></li>
+</ul>
+</nav>
+
 <p>&copy; 2026 My Website</p>
 </footer>
+
 </body>
 </html>
